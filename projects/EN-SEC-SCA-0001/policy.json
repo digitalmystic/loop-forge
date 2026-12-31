@@ -1,0 +1,27 @@
+{
+  "id": "EN-SEC-SCA-0001",
+  "version": "0.1.0",
+  "status": "DLOG",
+  "required": [
+    "integrity",
+    "pinned_versions",
+    "sbom",
+    "license_review",
+    "fresh_advisories",
+    "scan_complete",
+    "risk_review",
+    "rollback"
+  ],
+  "permissions": {
+    "automatic_remediation": false,
+    "production_deployment": false,
+    "external_inventory_upload": false,
+    "raw_federation": false
+  },
+  "gate": {
+    "pass": "+",
+    "hold": "0",
+    "blocked": "-"
+  },
+  "authority": "human"
+}
