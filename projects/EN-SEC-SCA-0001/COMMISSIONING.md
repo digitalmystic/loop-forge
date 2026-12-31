@@ -1,0 +1,5 @@
+# Commissioning and integration
+All roles below are proposed, not commissioned.
+Founding FIVE: isolated x86 development; primary Linux x86 scan; ARM64 verification; independent recovery; federation verification. Solid SEVEN adds low-power and independent replication roles. Test offline network denial, stale/missing cache, malformed reports, known synthetic vulnerable dependency, clean fixture, signature mismatch, resource usage, rollback and accessibility. Record versions, hashes, elapsed time, memory, advisory age, result and reviewer. Never install vulnerable fixtures.
+Core Lock: independent human authorization; EVENTHORIZON orchestration; SentinelZero prevention; SigmaZeta verification; NIGHT SHADOW advisory intelligence; ProjectPhoenix rollback. LEON accessible local summaries; Huginn schedules approved scans; Nexus LENS read-only reports; MYCELIUM distributes authenticated advisories only with consent; LEVIATHAN coordinates without authority to deploy.
+Candidates: Trivy, Gitleaks, Cosign, Grype, OpenSSF Scorecard, Renovate, Dependency-Track, GUAC, DefectDojo, OSV-Scalibr, OPA, in-toto, TUF. Review licenses, provenance and overlap before adding.
